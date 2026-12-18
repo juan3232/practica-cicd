@@ -1,0 +1,13 @@
+name: Mi primer pipeline
+on: push
+
+jobs:
+  saludo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+      - name: Decir hola
+        run: echo "¡Mi primer pipeline funciona!"
+      - name: Mostrar archivos
+        run: ls
